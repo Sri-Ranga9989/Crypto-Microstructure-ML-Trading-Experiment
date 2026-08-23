@@ -1,0 +1,9 @@
+horizon_sec,model,test_samples,accuracy,mean_p_up,mean_p_flat,mean_p_down,mean_gross_ev_bps,mean_cost_bps,mean_net_ev_bps,approved_trades
+10,LogisticRegression,89,0.2472,0.8211,0.1069,0.0721,2.97,24.01,-21.04,0
+10,CatBoost,89,0.2921,0.3367,0.3302,0.3331,0.01,24.01,-23.99,0
+30,LogisticRegression,65,0.3538,0.9618,0.0367,0.0014,3.72,24.01,-20.29,0
+30,CatBoost,65,0.3538,0.7892,0.0869,0.124,2.57,24.01,-21.44,0
+60,LogisticRegression,59,0.0,0.9244,0.0622,0.0134,3.71,24.01,-20.29,0
+60,CatBoost,59,0.0,0.8049,0.0577,0.1374,2.76,24.01,-21.25,0
+300,LogisticRegression,11,1.0,0.0,0.0032,0.9968,-4.26,24.0,-28.26,0
+300,CatBoost,11,1.0,0.0207,0.0338,0.9455,-3.95,24.0,-27.96,0

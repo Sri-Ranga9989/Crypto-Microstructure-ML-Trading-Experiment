@@ -1,0 +1,33 @@
+{
+  "experiment_id": "EXP-003-HORIZON-FEATURE-ANALYSIS",
+  "total_configurations_evaluated": 70,
+  "horizons_evaluated": [
+    10,
+    20,
+    30,
+    60,
+    120,
+    180,
+    300
+  ],
+  "feature_groups_evaluated": [
+    "GROUP_A_ORDER_BOOK",
+    "GROUP_B_TRADE_FLOW",
+    "GROUP_C_SPREAD_LIQUIDITY",
+    "GROUP_D_VOLATILITY_PRICE",
+    "GROUP_E_COMBINED"
+  ],
+  "models_evaluated": [
+    "LogisticRegression",
+    "CatBoost"
+  ],
+  "best_configuration": {
+    "horizon_sec": 120,
+    "feature_group": "GROUP_E_COMBINED",
+    "model": "LogisticRegression",
+    "mean_net_ev_bps": -17.97,
+    "accuracy": 0.1489,
+    "approved_trades": 0,
+    "statistical_status": "INSUFFICIENT DATA"
+  }
+}

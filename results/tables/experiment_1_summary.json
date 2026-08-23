@@ -1,0 +1,83 @@
+{
+  "experiment_id": "EXP-001-CONTROLLED-BENCHMARK",
+  "dataset": "BTCUSDT_microstructure_dataset_v1.0.0",
+  "dataset_start_utc": "2023-11-14T22:13:20.992000+00:00",
+  "dataset_end_utc": "2023-11-14T22:21:41.000000+00:00",
+  "test_start_utc": "2023-11-14T22:20:31.990000+00:00",
+  "test_end_utc": "2023-11-14T22:21:41.000000+00:00",
+  "test_samples": 61,
+  "strategies_evaluated": [
+    {
+      "strategy_name": "1_RANDOM_BASELINE",
+      "total_predictions": 61,
+      "up_predictions": 24,
+      "flat_predictions": 24,
+      "down_predictions": 13,
+      "trades_executed": 0,
+      "final_equity": 100.0,
+      "net_pnl": 0.0,
+      "return_pct": 0.0,
+      "total_fees_paid": 0.0
+    },
+    {
+      "strategy_name": "2_SHORT_TERM_MOMENTUM",
+      "total_predictions": 61,
+      "up_predictions": 13,
+      "flat_predictions": 15,
+      "down_predictions": 33,
+      "trades_executed": 0,
+      "final_equity": 100.0,
+      "net_pnl": 0.0,
+      "return_pct": 0.0,
+      "total_fees_paid": 0.0
+    },
+    {
+      "strategy_name": "3_ORDER_BOOK_IMBALANCE",
+      "total_predictions": 61,
+      "up_predictions": 26,
+      "flat_predictions": 12,
+      "down_predictions": 23,
+      "trades_executed": 0,
+      "final_equity": 100.0,
+      "net_pnl": 0.0,
+      "return_pct": 0.0,
+      "total_fees_paid": 0.0
+    },
+    {
+      "strategy_name": "4_TRADE_FLOW_IMBALANCE",
+      "total_predictions": 61,
+      "up_predictions": 22,
+      "flat_predictions": 23,
+      "down_predictions": 16,
+      "trades_executed": 0,
+      "final_equity": 100.0,
+      "net_pnl": 0.0,
+      "return_pct": 0.0,
+      "total_fees_paid": 0.0
+    },
+    {
+      "strategy_name": "5_LOGISTIC_REGRESSION",
+      "total_predictions": 61,
+      "up_predictions": 61,
+      "flat_predictions": 0,
+      "down_predictions": 0,
+      "trades_executed": 0,
+      "final_equity": 100.0,
+      "net_pnl": 0.0,
+      "return_pct": 0.0,
+      "total_fees_paid": 0.0
+    },
+    {
+      "strategy_name": "6_CATBOOST",
+      "total_predictions": 61,
+      "up_predictions": 45,
+      "flat_predictions": 0,
+      "down_predictions": 16,
+      "trades_executed": 0,
+      "final_equity": 100.0,
+      "net_pnl": 0.0,
+      "return_pct": 0.0,
+      "total_fees_paid": 0.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[2026-08-24 02:44:38] [INFO] [experiment_3:experiment_3.py:75] Starting Experiment 3 Full Grid Execution (7 Horizons x 5 Groups x 2 Models = 70 Runs).
+[2026-08-24 02:45:06] [INFO] [experiment_3:experiment_3.py:350] Top Candidate selected on validation set: Horizon=300s, Group=GROUP_B_TRADE_FLOW, Model=CatBoost (Val Acc=1.0)
+[2026-08-24 02:45:23] [INFO] [experiment_3:experiment_3.py:75] Starting Experiment 3 Full Grid Execution (7 Horizons x 5 Groups x 2 Models = 70 Runs).
+[2026-08-24 02:45:54] [INFO] [experiment_3:experiment_3.py:350] Top Candidate selected on validation set: Horizon=300s, Group=GROUP_B_TRADE_FLOW, Model=CatBoost (Val Acc=1.0)
+[2026-08-24 02:45:55] [INFO] [experiment_3:experiment_3.py:483] Experiment 3 completed successfully. All artifacts and reports written.
+[2026-08-24 02:46:27] [INFO] [experiment_3:experiment_3.py:75] Starting Experiment 3 Full Grid Execution (7 Horizons x 5 Groups x 2 Models = 70 Runs).
+[2026-08-24 02:46:58] [INFO] [experiment_3:experiment_3.py:350] Top Candidate selected on validation set: Horizon=300s, Group=GROUP_B_TRADE_FLOW, Model=CatBoost (Val Acc=1.0)
+[2026-08-24 02:46:59] [INFO] [experiment_3:experiment_3.py:483] Experiment 3 completed successfully. All artifacts and reports written.
+[2026-08-24 02:47:11] [INFO] [experiment_3:experiment_3.py:75] Starting Experiment 3 Full Grid Execution (7 Horizons x 5 Groups x 2 Models = 70 Runs).
+[2026-08-24 02:47:44] [INFO] [experiment_3:experiment_3.py:350] Top Candidate selected on validation set: Horizon=300s, Group=GROUP_B_TRADE_FLOW, Model=CatBoost (Val Acc=1.0)
+[2026-08-24 02:47:45] [INFO] [experiment_3:experiment_3.py:483] Experiment 3 completed successfully. All artifacts and reports written.
+[2026-08-24 02:53:17] [INFO] [experiment_3:experiment_3.py:75] Starting Experiment 3 Full Grid Execution (7 Horizons x 5 Groups x 2 Models = 70 Runs).
+[2026-08-24 02:53:48] [INFO] [experiment_3:experiment_3.py:350] Top Candidate selected on validation set: Horizon=300s, Group=GROUP_B_TRADE_FLOW, Model=CatBoost (Val Acc=1.0)
+[2026-08-24 02:53:49] [INFO] [experiment_3:experiment_3.py:483] Experiment 3 completed successfully. All artifacts and reports written.

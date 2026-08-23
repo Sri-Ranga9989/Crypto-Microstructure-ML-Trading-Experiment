@@ -1,0 +1,104 @@
+# ==============================================================================
+# CRYPTO-ML-THESIS: EXPERIMENT 1 RESEARCH CONFIGURATION
+# ==============================================================================
+# Immutable, pre-registered benchmark experiment configuration.
+# Modifications, hyperparameter tuning, and test-set optimizations are prohibited.
+# ==============================================================================
+
+research:
+  project_name: "crypto-ml-thesis"
+  version: "1.0.0"
+  random_seed: 42
+  experiment_dir: "experiments"
+  results_dir: "results"
+
+asset:
+  symbol: "BTCUSDT"
+  market: "spot"
+  quote_currency: "USDT"
+  base_currency: "BTC"
+  price_precision: 2
+  quantity_precision: 5
+  tick_size: 0.01
+  lot_size: 0.00001
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  features_dir: "data/features"
+  metadata_dir: "data/metadata"
+  book_depth_levels: 10
+  sampling_frequency_ms: 100
+  stream_endpoints:
+    depth: "wss://stream.binance.com:9443/ws/btcusdt@depth@100ms"
+    trades: "wss://stream.binance.com:9443/ws/btcusdt@trade"
+    rest_snapshot: "https://api.binance.com/api/v3/depth?symbol=BTCUSDT&limit=1000"
+
+features:
+  price_return_horizons_sec: [1, 5, 10, 30]
+  obi_depth_levels: [1, 5, 10]
+  rolling_volatility_window_sec: 60
+  feature_names:
+    - "mid_price"
+    - "spread"
+    - "spread_pct"
+    - "OBI_1"
+    - "OBI_5"
+    - "OBI_10"
+    - "trade_buy_volume"
+    - "trade_sell_volume"
+    - "trade_imbalance"
+    - "trade_count"
+    - "volume"
+    - "return_1s"
+    - "return_5s"
+    - "return_10s"
+    - "return_30s"
+    - "rolling_volatility"
+
+targets:
+  horizons_sec: [5, 10, 30]
+  default_horizon_sec: 10
+  threshold_theta: 0.0002       # Return threshold: > +theta is UP, < -theta is DOWN, else FLAT
+  classes: ["DOWN", "FLAT", "UP"]
+
+splitting:
+  method: "chronological"
+  train_ratio: 0.60
+  val_ratio: 0.20
+  test_ratio: 0.20
+  purge_overlap_sec: 30         # Purge window to eliminate label overlap between splits
+
+models:
+  baseline:
+    name: "LogisticRegression"
+    solver: "lbfgs"
+    max_iter: 1000
+    C: 1.0
+    class_weight: "balanced"
+    random_state: 42
+
+  primary:
+    name: "CatBoostClassifier"
+    iterations: 500
+    learning_rate: 0.03
+    depth: 6
+    loss_function: "MultiClass"
+    eval_metric: "MultiClass"
+    random_seed: 42
+    early_stopping_rounds: 50
+    verbose: False
+
+expected_value:
+  min_net_ev_threshold: 0.0001  # Minimum Net EV (+1 bps)
+  win_gain_multiplier: 1.0
+  loss_cost_multiplier: 1.0
+
+backtest:
+  initial_capital_inr: 100.0    # ₹100 simulation accounting scale
+  taker_fee_bps: 10.0           # 10 bps default assumption
+  cost_sensitivity_grid_bps: [0, 5, 10, 15, 20, 30]
+  slippage_model: "book_walk"   # Options: 'fixed', 'book_walk'
+  fixed_slippage_bps: 2.0
+  max_position_notional_pct: 1.0
+  allow_short: false            # Spot trading only: no short selling

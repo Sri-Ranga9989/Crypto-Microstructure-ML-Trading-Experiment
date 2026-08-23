@@ -1,0 +1,106 @@
+{
+  "experiment_id": "EXP-001-CONTROLLED-BENCHMARK",
+  "experiment_name": "Controlled Microstructure ML Benchmark Experiment 1",
+  "status": "FROZEN_READY",
+  "random_seed": 42,
+  "dataset": {
+    "identifier": "BTCUSDT_microstructure_dataset_v1.0.0",
+    "symbol": "BTCUSDT",
+    "market": "spot",
+    "sampling_frequency": "1s",
+    "total_rows": 502,
+    "time_range": {
+      "start_timestamp_ms": 1700000000992,
+      "end_timestamp_ms": 1700000501000,
+      "start_utc": "2023-11-14T22:13:20.992000+00:00",
+      "end_utc": "2023-11-14T22:21:41.000000+00:00"
+    }
+  },
+  "feature_list": [
+    "mid_price",
+    "spread",
+    "spread_pct",
+    "OBI_1",
+    "OBI_5",
+    "OBI_10",
+    "trade_buy_volume",
+    "trade_sell_volume",
+    "trade_imbalance",
+    "trade_count",
+    "volume",
+    "return_1s",
+    "return_5s",
+    "return_10s",
+    "return_30s",
+    "rolling_volatility"
+  ],
+  "target_definition": {
+    "primary_horizon_sec": 10,
+    "threshold_theta": 0.0002,
+    "classes": {
+      "-1": "DOWN (return < -theta)",
+      "0": "FLAT (-theta <= return <= +theta)",
+      "1": "UP (return > +theta)"
+    }
+  },
+  "chronological_partitions": {
+    "train_period": {
+      "count": 301,
+      "start_utc": "2023-11-14T22:13:20.992000+00:00",
+      "end_utc": "2023-11-14T22:18:20.976000+00:00"
+    },
+    "purge_gap_1_bars": 30,
+    "validation_period": {
+      "count": 70,
+      "start_utc": "2023-11-14T22:18:51.934000+00:00",
+      "end_utc": "2023-11-14T22:20:00.996000+00:00"
+    },
+    "purge_gap_2_bars": 30,
+    "test_period": {
+      "count": 71,
+      "status": "SEALED_UNTOUCHED",
+      "start_utc": "2023-11-14T22:20:31.990000+00:00",
+      "end_utc": "2023-11-14T22:21:41.000000+00:00"
+    }
+  },
+  "models": {
+    "baseline": {
+      "name": "LogisticRegression",
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "C": 1.0,
+      "class_weight": "balanced",
+      "random_state": 42
+    },
+    "primary": {
+      "name": "CatBoostClassifier",
+      "iterations": 500,
+      "learning_rate": 0.03,
+      "depth": 6,
+      "loss_function": "MultiClass",
+      "eval_metric": "MultiClass",
+      "early_stopping_rounds": 50,
+      "random_seed": 42,
+      "verbose": false
+    }
+  },
+  "execution_and_risk_rules": {
+    "starting_capital_inr": 100.0,
+    "position_sizing": "100% available cash (0.95 notional scaling)",
+    "max_simultaneous_positions": 1,
+    "long_short_restrictions": "Spot Long Only (No margin, no shorting, no leverage)",
+    "holding_period_bars": 10,
+    "decision_thresholds": {
+      "min_net_ev": 0.0001,
+      "min_win_prob": 0.35,
+      "gain_multiplier": 1.0,
+      "loss_multiplier": 1.0
+    },
+    "cost_assumptions": {
+      "taker_fee_bps": 10.0,
+      "fixed_slippage_bps": 2.0,
+      "spread": "dynamic top-of-book ask/bid crossing",
+      "order_book_depth_walking": true
+    }
+  }
+}
