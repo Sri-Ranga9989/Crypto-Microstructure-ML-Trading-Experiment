@@ -1,0 +1,3 @@
+[2026-08-24 01:49:35] [INFO] [cost_stress_test:run_cost_stress_test.py:28] Starting Phase 11 Transaction-Cost Stress Test Pipeline.
+[2026-08-24 01:49:36] [INFO] [cost_stress_test:run_cost_stress_test.py:78] Saved Cost vs. Return plot to: D:\Crypto Microstructure ML Trading Experiment\results\figures\cost_vs_net_return.png
+[2026-08-24 01:49:36] [INFO] [cost_stress_test:run_cost_stress_test.py:97] Saved stress test JSON report to: D:\Crypto Microstructure ML Trading Experiment\results\tables\cost_stress_test_report.json

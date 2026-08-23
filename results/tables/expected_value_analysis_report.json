@@ -1,0 +1,120 @@
+{
+  "thresholds": {
+    "min_net_ev": 0.0001,
+    "min_win_prob": 0.35,
+    "default_target_return": 0.0002,
+    "gain_multiplier": 1.0,
+    "loss_multiplier": 1.0,
+    "allow_short": false
+  },
+  "cost_sensitivity_grid": {
+    "fee_0.0bps": {
+      "fee_bps": 0.0,
+      "mean_roundtrip_cost_bps": 4.0045714285714284,
+      "approved_trades": 0,
+      "approval_rate_pct": 0.0,
+      "mean_gross_ev_bps": -1.8312857142857142,
+      "mean_net_ev_bps": -5.8387142857142855,
+      "rejections": {
+        "Win probability (0.3372) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3384) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3356) below minimum threshold (0.3500)": 11,
+        "Win probability (0.3454) below minimum threshold (0.3500)": 6,
+        "Win probability (0.3333) below minimum threshold (0.3500)": 4,
+        "Win probability (0.3326) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3323) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3353) below minimum threshold (0.3500)": 3
+      }
+    },
+    "fee_5.0bps": {
+      "fee_bps": 5.0,
+      "mean_roundtrip_cost_bps": 14.004571428571424,
+      "approved_trades": 0,
+      "approval_rate_pct": 0.0,
+      "mean_gross_ev_bps": -1.8312857142857142,
+      "mean_net_ev_bps": -15.838714285714286,
+      "rejections": {
+        "Win probability (0.3372) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3384) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3356) below minimum threshold (0.3500)": 11,
+        "Win probability (0.3454) below minimum threshold (0.3500)": 6,
+        "Win probability (0.3333) below minimum threshold (0.3500)": 4,
+        "Win probability (0.3326) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3323) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3353) below minimum threshold (0.3500)": 3
+      }
+    },
+    "fee_10.0bps": {
+      "fee_bps": 10.0,
+      "mean_roundtrip_cost_bps": 24.004571428571428,
+      "approved_trades": 0,
+      "approval_rate_pct": 0.0,
+      "mean_gross_ev_bps": -1.8312857142857142,
+      "mean_net_ev_bps": -25.838714285714282,
+      "rejections": {
+        "Win probability (0.3372) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3384) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3356) below minimum threshold (0.3500)": 11,
+        "Win probability (0.3454) below minimum threshold (0.3500)": 6,
+        "Win probability (0.3333) below minimum threshold (0.3500)": 4,
+        "Win probability (0.3326) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3323) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3353) below minimum threshold (0.3500)": 3
+      }
+    },
+    "fee_15.0bps": {
+      "fee_bps": 15.0,
+      "mean_roundtrip_cost_bps": 34.00457142857142,
+      "approved_trades": 0,
+      "approval_rate_pct": 0.0,
+      "mean_gross_ev_bps": -1.8312857142857142,
+      "mean_net_ev_bps": -35.83871428571428,
+      "rejections": {
+        "Win probability (0.3372) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3384) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3356) below minimum threshold (0.3500)": 11,
+        "Win probability (0.3454) below minimum threshold (0.3500)": 6,
+        "Win probability (0.3333) below minimum threshold (0.3500)": 4,
+        "Win probability (0.3326) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3323) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3353) below minimum threshold (0.3500)": 3
+      }
+    },
+    "fee_20.0bps": {
+      "fee_bps": 20.0,
+      "mean_roundtrip_cost_bps": 44.00457142857144,
+      "approved_trades": 0,
+      "approval_rate_pct": 0.0,
+      "mean_gross_ev_bps": -1.8312857142857142,
+      "mean_net_ev_bps": -45.838714285714296,
+      "rejections": {
+        "Win probability (0.3372) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3384) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3356) below minimum threshold (0.3500)": 11,
+        "Win probability (0.3454) below minimum threshold (0.3500)": 6,
+        "Win probability (0.3333) below minimum threshold (0.3500)": 4,
+        "Win probability (0.3326) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3323) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3353) below minimum threshold (0.3500)": 3
+      }
+    },
+    "fee_30.0bps": {
+      "fee_bps": 30.0,
+      "mean_roundtrip_cost_bps": 64.00457142857144,
+      "approved_trades": 0,
+      "approval_rate_pct": 0.0,
+      "mean_gross_ev_bps": -1.8312857142857142,
+      "mean_net_ev_bps": -65.8387142857143,
+      "rejections": {
+        "Win probability (0.3372) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3384) below minimum threshold (0.3500)": 20,
+        "Win probability (0.3356) below minimum threshold (0.3500)": 11,
+        "Win probability (0.3454) below minimum threshold (0.3500)": 6,
+        "Win probability (0.3333) below minimum threshold (0.3500)": 4,
+        "Win probability (0.3326) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3323) below minimum threshold (0.3500)": 3,
+        "Win probability (0.3353) below minimum threshold (0.3500)": 3
+      }
+    }
+  }
+}

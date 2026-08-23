@@ -1,0 +1,78 @@
+{
+  "cost_tiers": [
+    {
+      "cost_bps": 0.0,
+      "trades": 0,
+      "return_pct": 0.0,
+      "net_pnl": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.0,
+      "profit_factor": 0.0,
+      "win_rate_pct": 0.0,
+      "total_fees_paid": 0.0,
+      "total_slippage_paid": 0.0
+    },
+    {
+      "cost_bps": 5.0,
+      "trades": 0,
+      "return_pct": 0.0,
+      "net_pnl": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.0,
+      "profit_factor": 0.0,
+      "win_rate_pct": 0.0,
+      "total_fees_paid": 0.0,
+      "total_slippage_paid": 0.0
+    },
+    {
+      "cost_bps": 10.0,
+      "trades": 0,
+      "return_pct": 0.0,
+      "net_pnl": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.0,
+      "profit_factor": 0.0,
+      "win_rate_pct": 0.0,
+      "total_fees_paid": 0.0,
+      "total_slippage_paid": 0.0
+    },
+    {
+      "cost_bps": 15.0,
+      "trades": 0,
+      "return_pct": 0.0,
+      "net_pnl": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.0,
+      "profit_factor": 0.0,
+      "win_rate_pct": 0.0,
+      "total_fees_paid": 0.0,
+      "total_slippage_paid": 0.0
+    },
+    {
+      "cost_bps": 20.0,
+      "trades": 0,
+      "return_pct": 0.0,
+      "net_pnl": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.0,
+      "profit_factor": 0.0,
+      "win_rate_pct": 0.0,
+      "total_fees_paid": 0.0,
+      "total_slippage_paid": 0.0
+    },
+    {
+      "cost_bps": 30.0,
+      "trades": 0,
+      "return_pct": 0.0,
+      "net_pnl": 0.0,
+      "sharpe_ratio": 0.0,
+      "max_drawdown_pct": 0.0,
+      "profit_factor": 0.0,
+      "win_rate_pct": 0.0,
+      "total_fees_paid": 0.0,
+      "total_slippage_paid": 0.0
+    }
+  ],
+  "breakeven_cost_bps": 0.0,
+  "analysis_notes": "Zero trades approved across all cost tiers due to negative gross expected value."
+}

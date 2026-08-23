@@ -1,0 +1,5 @@
+[2026-08-24 01:29:05] [INFO] [target_generation:run_target_generation.py:26] Starting Phase 4 Target Generation & Class Distribution Analysis.
+[2026-08-24 01:29:05] [INFO] [target_generation:run_target_generation.py:32] Loading existing feature store: D:\Crypto Microstructure ML Trading Experiment\data\features\microstructure_features.parquet
+[2026-08-24 01:29:06] [INFO] [target_generation:run_target_generation.py:45] Generating forward targets for horizons: [5, 10, 30] sec with threshold theta=0.0002 (2.0 bps).
+[2026-08-24 01:29:06] [INFO] [target_generation:run_target_generation.py:58] Labeled dataset saved to: D:\Crypto Microstructure ML Trading Experiment\data\features\labeled_dataset.parquet (Shape: (502, 27))
+[2026-08-24 01:29:06] [INFO] [target_generation:run_target_generation.py:69] Target distribution report written to: D:\Crypto Microstructure ML Trading Experiment\results\tables\target_distribution_report.json

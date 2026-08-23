@@ -1,0 +1,112 @@
+{
+  "strategy_bootstrap_analysis": {
+    "bootstrap_method": "trade_level_iid_bootstrap",
+    "n_resamples": 10000,
+    "random_seed": 42,
+    "confidence_level": 0.95,
+    "sample_size_trades": 0,
+    "statistical_claim": "NO STATISTICAL SIGNIFICANCE (Zero Trades)",
+    "executive_summary": "No trade signals were approved by the Expected-Value gate. In accordance with rigorous academic integrity, zero statistical edge is claimed.",
+    "metrics": {
+      "mean_trade_return": {
+        "metric_name": "mean_trade_return",
+        "point_estimate": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "confidence_level": 0.95,
+        "standard_error": 0.0,
+        "p_value_two_sided": 1.0,
+        "is_statistically_significant": false,
+        "interpretation": "Zero trades executed; cannot compute statistical significance."
+      }
+    }
+  },
+  "benchmark_h0_null_analysis": {
+    "bootstrap_method": "trade_level_iid_bootstrap",
+    "n_resamples": 10000,
+    "random_seed": 42,
+    "confidence_level": 0.95,
+    "sample_size_trades": 50,
+    "statistical_claim": "NO STATISTICALLY SIGNIFICANT EDGE (Fail to Reject H0)",
+    "executive_summary": "Empirical bootstrap resampling fails to reject the null hypothesis H0 (mu <= 0). Zero lies within the 95% confidence interval [-9.16 bps, -1.46 bps] with p = 0.0080.",
+    "metrics": {
+      "mean_trade_return": {
+        "metric_name": "mean_trade_return",
+        "point_estimate": -0.000538,
+        "ci_lower": -0.000916,
+        "ci_upper": -0.000146,
+        "confidence_level": 0.95,
+        "standard_error": 0.000197,
+        "p_value_two_sided": 0.008,
+        "is_statistically_significant": false,
+        "interpretation": "Statistically significant negative mean_trade_return at 95% confidence (p=0.0080)."
+      },
+      "aggregate_return": {
+        "metric_name": "aggregate_return",
+        "point_estimate": -0.026606,
+        "ci_lower": -0.044843,
+        "ci_upper": -0.007331,
+        "confidence_level": 0.95,
+        "standard_error": 0.009596,
+        "p_value_two_sided": 0.008,
+        "is_statistically_significant": false,
+        "interpretation": "Statistically significant negative aggregate_return at 95% confidence (p=0.0080)."
+      },
+      "trade_sharpe_ratio": {
+        "metric_name": "trade_sharpe_ratio",
+        "point_estimate": -0.384298,
+        "ci_lower": -0.703132,
+        "ci_upper": -0.10292,
+        "confidence_level": 0.95,
+        "standard_error": 0.153187,
+        "p_value_two_sided": 0.008,
+        "is_statistically_significant": false,
+        "interpretation": "Statistically significant negative trade_sharpe_ratio at 95% confidence (p=0.0080)."
+      }
+    }
+  },
+  "benchmark_h1_edge_analysis": {
+    "bootstrap_method": "trade_level_iid_bootstrap",
+    "n_resamples": 10000,
+    "random_seed": 42,
+    "confidence_level": 0.95,
+    "sample_size_trades": 50,
+    "statistical_claim": "STATISTICALLY SIGNIFICANT POSITIVE EDGE DETECTED",
+    "executive_summary": "The trading strategy demonstrates a statistically detectable positive edge at the 95% confidence level with p = 0.0000.",
+    "metrics": {
+      "mean_trade_return": {
+        "metric_name": "mean_trade_return",
+        "point_estimate": 0.000827,
+        "ci_lower": 0.000464,
+        "ci_upper": 0.001194,
+        "confidence_level": 0.95,
+        "standard_error": 0.000183,
+        "p_value_two_sided": 0.0,
+        "is_statistically_significant": true,
+        "interpretation": "Statistically significant positive mean_trade_return at 95% confidence (p=0.0000)."
+      },
+      "aggregate_return": {
+        "metric_name": "aggregate_return",
+        "point_estimate": 0.042138,
+        "ci_lower": 0.0234,
+        "ci_upper": 0.061449,
+        "confidence_level": 0.95,
+        "standard_error": 0.00955,
+        "p_value_two_sided": 0.0,
+        "is_statistically_significant": true,
+        "interpretation": "Statistically significant positive aggregate_return at 95% confidence (p=0.0000)."
+      },
+      "trade_sharpe_ratio": {
+        "metric_name": "trade_sharpe_ratio",
+        "point_estimate": 0.630331,
+        "ci_lower": 0.327695,
+        "ci_upper": 1.047835,
+        "confidence_level": 0.95,
+        "standard_error": 0.18307,
+        "p_value_two_sided": 0.0,
+        "is_statistically_significant": true,
+        "interpretation": "Statistically significant positive trade_sharpe_ratio at 95% confidence (p=0.0000)."
+      }
+    }
+  }
+}

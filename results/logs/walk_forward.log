@@ -1,0 +1,11 @@
+[2026-08-24 01:54:22] [INFO] [walk_forward:run_walk_forward.py:27] Starting Phase 12 Chronological Walk-Forward Validation Pipeline.
+[2026-08-24 01:54:23] [INFO] [walk_forward:run_walk_forward.py:36] Loaded full dataset with 502 total chronological bars.
+[2026-08-24 01:54:23] [INFO] [walk_forward:run_walk_forward.py:68] Executing rolling walk-forward windows...
+[2026-08-24 01:56:47] [INFO] [walk_forward:run_walk_forward.py:27] Starting Phase 12 Chronological Walk-Forward Validation Pipeline.
+[2026-08-24 01:56:47] [INFO] [walk_forward:run_walk_forward.py:36] Loaded full dataset with 502 total chronological bars.
+[2026-08-24 01:56:47] [INFO] [walk_forward:run_walk_forward.py:68] Executing rolling walk-forward windows...
+[2026-08-24 01:57:07] [INFO] [walk_forward:run_walk_forward.py:27] Starting Phase 12 Chronological Walk-Forward Validation Pipeline.
+[2026-08-24 01:57:07] [INFO] [walk_forward:run_walk_forward.py:36] Loaded full dataset with 502 total chronological bars.
+[2026-08-24 01:57:07] [INFO] [walk_forward:run_walk_forward.py:68] Executing rolling walk-forward windows...
+[2026-08-24 01:57:09] [INFO] [walk_forward:run_walk_forward.py:122] Saved Walk-Forward Equity Curve to: D:\Crypto Microstructure ML Trading Experiment\results\figures\walk_forward_equity_curve.png
+[2026-08-24 01:57:09] [INFO] [walk_forward:run_walk_forward.py:128] Saved Walk-Forward JSON results to: D:\Crypto Microstructure ML Trading Experiment\results\tables\walk_forward_results.json

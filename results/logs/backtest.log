@@ -1,0 +1,5 @@
+[2026-08-24 01:46:36] [INFO] [backtest_runner:run_backtest.py:28] Starting Phase 10 Cost-Aware Historical Taker Backtest.
+[2026-08-24 01:46:36] [INFO] [backtest_runner:run_backtest.py:103] Saved default trade log to: D:\Crypto Microstructure ML Trading Experiment\results\tables\trade_log.csv
+[2026-08-24 01:47:18] [INFO] [backtest_runner:run_backtest.py:28] Starting Phase 10 Cost-Aware Historical Taker Backtest.
+[2026-08-24 01:47:19] [INFO] [backtest_runner:run_backtest.py:103] Saved default trade log to: D:\Crypto Microstructure ML Trading Experiment\results\tables\trade_log.csv
+[2026-08-24 01:47:19] [INFO] [backtest_runner:run_backtest.py:126] Saved backtest report to: D:\Crypto Microstructure ML Trading Experiment\results\tables\backtest_results.json

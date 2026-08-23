@@ -1,0 +1,8 @@
+[2026-08-24 01:35:39] [INFO] [logistic_baseline:run_logistic_baseline.py:27] Starting Phase 6 Logistic Regression Baseline Training Pipeline.
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:44] Loaded partitions: Train=301 rows, Val=70 rows, Test=71 rows.
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:50] Target horizon: 10s ('target_label_10s'). Features: 16 scaled predictors.
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:58] Training samples: 301, Validation samples: 70, Test samples: 61
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:70] Fitting LogisticRegression baseline with C=1.0, solver=lbfgs, class_weight=balanced.
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:72] Model fitting complete.
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:144] Saved baseline evaluation report to: D:\Crypto Microstructure ML Trading Experiment\results\tables\logistic_baseline_report.json
+[2026-08-24 01:35:40] [INFO] [logistic_baseline:run_logistic_baseline.py:168] Registered experiment trial in manifest: D:\Crypto Microstructure ML Trading Experiment\experiments\EXP-BASE-LOGISTIC-001.json

@@ -1,0 +1,54 @@
+{
+  "created_at_utc": "2026-08-23T20:03:51.956715+00:00",
+  "dataset_name": "BTCUSDT_microstructure_dataset",
+  "total_rows": 502,
+  "purged_rows": 60,
+  "feature_columns": [
+    "mid_price",
+    "spread",
+    "spread_pct",
+    "OBI_1",
+    "OBI_5",
+    "OBI_10",
+    "trade_buy_volume",
+    "trade_sell_volume",
+    "trade_imbalance",
+    "trade_count",
+    "volume",
+    "return_1s",
+    "return_5s",
+    "return_10s",
+    "return_30s",
+    "rolling_volatility"
+  ],
+  "target_columns": [
+    "target_label_5s",
+    "target_label_10s",
+    "target_label_30s"
+  ],
+  "train_split": {
+    "name": "TRAIN",
+    "count": 301,
+    "start_timestamp": 1700000000992,
+    "end_timestamp": 1700000300976,
+    "start_utc": "2023-11-14T22:13:20.992000+00:00",
+    "end_utc": "2023-11-14T22:18:20.976000+00:00"
+  },
+  "val_split": {
+    "name": "VALIDATION",
+    "count": 70,
+    "start_timestamp": 1700000331934,
+    "end_timestamp": 1700000400996,
+    "start_utc": "2023-11-14T22:18:51.934000+00:00",
+    "end_utc": "2023-11-14T22:20:00.996000+00:00"
+  },
+  "test_split": {
+    "name": "TEST",
+    "count": 71,
+    "start_timestamp": 1700000431990,
+    "end_timestamp": 1700000501000,
+    "start_utc": "2023-11-14T22:20:31.990000+00:00",
+    "end_utc": "2023-11-14T22:21:41+00:00"
+  },
+  "scaling_method": "StandardScaler"
+}

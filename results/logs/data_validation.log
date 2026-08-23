@@ -1,0 +1,9 @@
+[2026-08-24 01:17:57] [INFO] [data_validation:run_data_validation.py:69] Starting Phase 2 Data Validation & Order Book Reconstruction test run.
+[2026-08-24 01:17:57] [INFO] [data_validation:run_data_validation.py:74] Validating 1000 synthetic depth events (including 4 controlled injected corruption scenarios).
+[2026-08-24 01:17:57] [INFO] [data_validation:run_data_validation.py:79] Validation report successfully written to: D:\Crypto Microstructure ML Trading Experiment\results\tables\data_validation_report.json
+[2026-08-24 01:17:57] [INFO] [data_validation:run_data_validation.py:100] LocalOrderBook applied 0 continuous in-sequence diff updates. Synced status: CORRUPTED_SEQUENCE_GAP
+[2026-08-24 01:18:12] [INFO] [data_validation:run_data_validation.py:69] Starting Phase 2 Data Validation & Order Book Reconstruction test run.
+[2026-08-24 01:18:12] [INFO] [data_validation:run_data_validation.py:74] Validating 1000 synthetic depth events (including 4 controlled injected corruption scenarios).
+[2026-08-24 01:18:12] [INFO] [data_validation:run_data_validation.py:79] Validation report successfully written to: D:\Crypto Microstructure ML Trading Experiment\results\tables\data_validation_report.json
+[2026-08-24 01:18:12] [INFO] [data_validation:run_data_validation.py:100] Clean LocalOrderBook applied 100/100 diff updates. Synced: True
+[2026-08-24 01:18:12] [INFO] [data_validation:run_data_validation.py:114] Corruption detected at update 2051-2055. Status: CORRUPTED_SEQUENCE_GAP

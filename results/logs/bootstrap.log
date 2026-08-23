@@ -1,0 +1,5 @@
+[2026-08-24 02:00:13] [INFO] [bootstrap_robustness:run_bootstrap_robustness.py:26] Starting Phase 13 Bootstrap Statistical Robustness Analysis Pipeline.
+[2026-08-24 02:01:55] [INFO] [bootstrap_robustness:run_bootstrap_robustness.py:26] Starting Phase 13 Bootstrap Statistical Robustness Analysis Pipeline.
+[2026-08-24 02:01:55] [INFO] [bootstrap_robustness:run_bootstrap_robustness.py:43] Could not parse trade log (No columns to parse from file); proceeding with 0 trades.
+[2026-08-24 02:01:57] [INFO] [bootstrap_robustness:run_bootstrap_robustness.py:100] Saved benchmark bootstrap distribution plot to: D:\Crypto Microstructure ML Trading Experiment\results\figures\bootstrap_distributions.png
+[2026-08-24 02:01:57] [INFO] [bootstrap_robustness:run_bootstrap_robustness.py:111] Saved bootstrap robustness report to: D:\Crypto Microstructure ML Trading Experiment\results\tables\bootstrap_robustness_report.json

@@ -1,0 +1,29 @@
+# Numerical & High-Performance Data Processing
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+pyarrow>=15.0.0
+
+# Machine Learning & Baselines
+catboost>=1.2.0
+scikit-learn>=1.4.0
+
+# Network & Asynchronous Feeds (Public data only)
+aiohttp>=3.9.0
+websockets>=12.0
+requests>=2.31.0
+
+# Configuration & Data Validation
+pyyaml>=6.0.1
+pydantic>=2.6.0
+
+# Logging & Progress Utilities
+tqdm>=4.66.0
+
+# Visualization & Diagnostics
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Quality Assurance & Testing
+pytest>=8.0.0
+pytest-cov>=4.1.0

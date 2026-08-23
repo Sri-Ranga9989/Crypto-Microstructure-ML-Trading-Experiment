@@ -1,0 +1,6 @@
+[2026-08-24 01:40:15] [INFO] [catboost_primary:run_catboost_primary.py:29] Starting Phase 7 CatBoost Primary Model Training Pipeline.
+[2026-08-24 01:40:15] [INFO] [catboost_primary:run_catboost_primary.py:55] Partitions: Train=301, Validation=70, Test=61
+[2026-08-24 01:40:15] [INFO] [catboost_primary:run_catboost_primary.py:56] Target: target_label_10s (10s horizon, threshold theta=0.0002)
+[2026-08-24 01:40:15] [INFO] [catboost_primary:run_catboost_primary.py:71] Fitting CatBoost with 500 max iterations, depth=6, lr=0.03 (Early stopping on Val).
+[2026-08-24 01:40:16] [INFO] [catboost_primary:run_catboost_primary.py:73] CatBoost fitting complete.
+[2026-08-24 01:40:16] [INFO] [catboost_primary:run_catboost_primary.py:194] Registered primary CatBoost experiment in manifest: D:\Crypto Microstructure ML Trading Experiment\experiments\EXP-PRIM-CATBOOST-001.json

@@ -1,0 +1,12 @@
+[2026-08-24 01:33:21] [INFO] [dataset_split:run_dataset_split.py:25] Starting Phase 5 Chronological Dataset Splitting Pipeline.
+[2026-08-24 01:33:21] [INFO] [dataset_split:run_dataset_split.py:35] Loaded labeled dataset with 502 rows and 27 columns.
+[2026-08-24 01:33:21] [INFO] [dataset_split:run_dataset_split.py:49] Splitting dataset: Train=60%, Val=20%, Test=20% (Purge window: 30 bars).
+[2026-08-24 01:33:21] [INFO] [dataset_split:run_dataset_split.py:57] Fitting ZeroLeakagePreprocessor (StandardScaler) strictly on Train features.
+[2026-08-24 01:33:51] [INFO] [dataset_split:run_dataset_split.py:25] Starting Phase 5 Chronological Dataset Splitting Pipeline.
+[2026-08-24 01:33:51] [INFO] [dataset_split:run_dataset_split.py:35] Loaded labeled dataset with 502 rows and 27 columns.
+[2026-08-24 01:33:51] [INFO] [dataset_split:run_dataset_split.py:49] Splitting dataset: Train=60%, Val=20%, Test=20% (Purge window: 30 bars).
+[2026-08-24 01:33:51] [INFO] [dataset_split:run_dataset_split.py:57] Fitting ZeroLeakagePreprocessor (StandardScaler) strictly on Train features.
+[2026-08-24 01:33:52] [INFO] [dataset_split:run_dataset_split.py:84] Saved Train partition: D:\Crypto Microstructure ML Trading Experiment\data\processed\train.parquet (301 rows)
+[2026-08-24 01:33:52] [INFO] [dataset_split:run_dataset_split.py:85] Saved Validation partition: D:\Crypto Microstructure ML Trading Experiment\data\processed\val.parquet (70 rows)
+[2026-08-24 01:33:52] [INFO] [dataset_split:run_dataset_split.py:86] Saved Test partition: D:\Crypto Microstructure ML Trading Experiment\data\processed\test.parquet (71 rows)
+[2026-08-24 01:33:52] [INFO] [dataset_split:run_dataset_split.py:94] Dataset manifest written to: D:\Crypto Microstructure ML Trading Experiment\data\metadata\dataset_manifest.json and D:\Crypto Microstructure ML Trading Experiment\results\tables\dataset_manifest.json

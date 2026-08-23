@@ -1,0 +1,303 @@
+{
+  "model": "CatBoostClassifier",
+  "hyperparameters": {
+    "iterations": 500,
+    "learning_rate": 0.03,
+    "depth": 6,
+    "early_stopping_rounds": 50
+  },
+  "train_metrics": {
+    "partition_name": "TRAIN",
+    "sample_count": 301,
+    "accuracy": 0.6445,
+    "balanced_accuracy": 0.5475,
+    "precision_macro": 0.7083,
+    "recall_macro": 0.5475,
+    "f1_macro": 0.553,
+    "f1_weighted": 0.614,
+    "log_loss_val": 1.0886,
+    "confusion_matrix": [
+      [
+        121,
+        1,
+        14
+      ],
+      [
+        39,
+        10,
+        5
+      ],
+      [
+        46,
+        2,
+        63
+      ]
+    ],
+    "classes": [
+      -1,
+      0,
+      1
+    ],
+    "class_names": [
+      "DOWN",
+      "FLAT",
+      "UP"
+    ],
+    "classification_report_dict": {
+      "DOWN": {
+        "precision": 0.587378640776699,
+        "recall": 0.8897058823529411,
+        "f1-score": 0.7076023391812866,
+        "support": 136.0
+      },
+      "FLAT": {
+        "precision": 0.7692307692307693,
+        "recall": 0.18518518518518517,
+        "f1-score": 0.29850746268656714,
+        "support": 54.0
+      },
+      "UP": {
+        "precision": 0.7682926829268293,
+        "recall": 0.5675675675675675,
+        "f1-score": 0.6528497409326425,
+        "support": 111.0
+      },
+      "accuracy": 0.6445182724252492,
+      "macro avg": {
+        "precision": 0.7083006976447658,
+        "recall": 0.5474862117018979,
+        "f1-score": 0.5529865142668321,
+        "support": 301.0
+      },
+      "weighted avg": {
+        "precision": 0.6867190846809657,
+        "recall": 0.6445182724252492,
+        "f1-score": 0.6140187453729333,
+        "support": 301.0
+      }
+    },
+    "mean_probabilities": {
+      "P_DOWN": 0.3358855664995296,
+      "P_FLAT": 0.33081756058420475,
+      "P_UP": 0.33329687291626564
+    }
+  },
+  "validation_metrics": {
+    "partition_name": "VALIDATION",
+    "sample_count": 70,
+    "accuracy": 0.3429,
+    "balanced_accuracy": 0.321,
+    "precision_macro": 0.1611,
+    "recall_macro": 0.321,
+    "f1_macro": 0.2113,
+    "f1_weighted": 0.2175,
+    "log_loss_val": 1.098,
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        8
+      ],
+      [
+        5,
+        0,
+        29
+      ],
+      [
+        4,
+        0,
+        23
+      ]
+    ],
+    "classes": [
+      -1,
+      0,
+      1
+    ],
+    "class_names": [
+      "DOWN",
+      "FLAT",
+      "UP"
+    ],
+    "classification_report_dict": {
+      "DOWN": {
+        "precision": 0.1,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.10526315789473684,
+        "support": 9.0
+      },
+      "FLAT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 34.0
+      },
+      "UP": {
+        "precision": 0.38333333333333336,
+        "recall": 0.8518518518518519,
+        "f1-score": 0.5287356321839081,
+        "support": 27.0
+      },
+      "accuracy": 0.34285714285714286,
+      "macro avg": {
+        "precision": 0.16111111111111112,
+        "recall": 0.3209876543209877,
+        "f1-score": 0.21133293002621498,
+        "support": 70.0
+      },
+      "weighted avg": {
+        "precision": 0.16071428571428573,
+        "recall": 0.34285714285714286,
+        "f1-score": 0.21747472128597356,
+        "support": 70.0
+      }
+    },
+    "mean_probabilities": {
+      "P_DOWN": 0.3321771298143987,
+      "P_FLAT": 0.3305560520416728,
+      "P_UP": 0.33726681814392834
+    }
+  },
+  "test_metrics": {
+    "partition_name": "TEST",
+    "sample_count": 61,
+    "accuracy": 0.2623,
+    "balanced_accuracy": 0.3261,
+    "precision_macro": 0.1722,
+    "recall_macro": 0.3261,
+    "f1_macro": 0.19,
+    "f1_weighted": 0.1817,
+    "log_loss_val": 1.0989,
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        29
+      ],
+      [
+        10,
+        0,
+        4
+      ],
+      [
+        2,
+        0,
+        12
+      ]
+    ],
+    "classes": [
+      -1,
+      0,
+      1
+    ],
+    "class_names": [
+      "DOWN",
+      "FLAT",
+      "UP"
+    ],
+    "classification_report_dict": {
+      "DOWN": {
+        "precision": 0.25,
+        "recall": 0.12121212121212122,
+        "f1-score": 0.16326530612244897,
+        "support": 33.0
+      },
+      "FLAT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 14.0
+      },
+      "UP": {
+        "precision": 0.26666666666666666,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.4067796610169492,
+        "support": 14.0
+      },
+      "accuracy": 0.26229508196721313,
+      "macro avg": {
+        "precision": 0.1722222222222222,
+        "recall": 0.3261183261183261,
+        "f1-score": 0.19001498904646605,
+        "support": 61.0
+      },
+      "weighted avg": {
+        "precision": 0.196448087431694,
+        "recall": 0.26229508196721313,
+        "f1-score": 0.18168312059472302,
+        "support": 61.0
+      }
+    },
+    "mean_probabilities": {
+      "P_DOWN": 0.3324249887288466,
+      "P_FLAT": 0.3302384726376201,
+      "P_UP": 0.33733653863353313
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "scaled_mid_price",
+      "importance": 34.29566192923312
+    },
+    {
+      "feature": "scaled_return_30s",
+      "importance": 26.835670195393316
+    },
+    {
+      "feature": "scaled_return_5s",
+      "importance": 15.274175624163556
+    },
+    {
+      "feature": "scaled_return_1s",
+      "importance": 13.844667033280706
+    },
+    {
+      "feature": "scaled_OBI_1",
+      "importance": 9.749825217929322
+    },
+    {
+      "feature": "scaled_OBI_5",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_spread",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_spread_pct",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_trade_sell_volume",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_trade_buy_volume",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_OBI_10",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_trade_imbalance",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_volume",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_trade_count",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_return_10s",
+      "importance": 0.0
+    },
+    {
+      "feature": "scaled_rolling_volatility",
+      "importance": 0.0
+    }
+  ]
+}

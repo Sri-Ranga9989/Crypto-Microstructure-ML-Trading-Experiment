@@ -1,0 +1,48 @@
+{
+  "experiment_id": "EXP-BASE-LOGISTIC-001",
+  "timestamp_utc": "2026-08-23T20:05:40.293956+00:00",
+  "data_version": "1.0.0",
+  "feature_version": "1.0.0",
+  "target_version": "1.0.0",
+  "model_name": "LogisticRegression",
+  "hyperparameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "class_weight": "balanced"
+  },
+  "target_horizon_sec": 10,
+  "threshold_theta": 0.0002,
+  "cost_assumptions_bps": 10.0,
+  "slippage_assumptions_bps": 2.0,
+  "train_period": {},
+  "val_period": {},
+  "test_period": {},
+  "features_used": [
+    "scaled_mid_price",
+    "scaled_spread",
+    "scaled_spread_pct",
+    "scaled_OBI_1",
+    "scaled_OBI_5",
+    "scaled_OBI_10",
+    "scaled_trade_buy_volume",
+    "scaled_trade_sell_volume",
+    "scaled_trade_imbalance",
+    "scaled_trade_count",
+    "scaled_volume",
+    "scaled_return_1s",
+    "scaled_return_5s",
+    "scaled_return_10s",
+    "scaled_return_30s",
+    "scaled_rolling_volatility"
+  ],
+  "random_seed": 42,
+  "metrics": {
+    "val_accuracy": 0.3857,
+    "val_f1_macro": 0.1856,
+    "val_log_loss": 1.7726,
+    "test_accuracy": 0.2295,
+    "test_f1_macro": 0.1244,
+    "test_log_loss": 1.9648
+  },
+  "notes": "Phase 6 Logistic Regression statistical baseline trial."
+}

@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-08-23T19:59:06.044554+00:00",
+  "threshold_theta": 0.0002,
+  "horizons_report": {
+    "5s": {
+      "horizon_sec": 5,
+      "threshold_theta": 0.0002,
+      "total_valid_samples": 497,
+      "up_count": 124,
+      "flat_count": 219,
+      "down_count": 154,
+      "up_pct": 24.95,
+      "flat_pct": 44.06,
+      "down_pct": 30.99,
+      "severe_imbalance_detected": false,
+      "imbalance_warning": null
+    },
+    "10s": {
+      "horizon_sec": 10,
+      "threshold_theta": 0.0002,
+      "total_valid_samples": 492,
+      "up_count": 164,
+      "flat_count": 109,
+      "down_count": 219,
+      "up_pct": 33.33,
+      "flat_pct": 22.15,
+      "down_pct": 44.51,
+      "severe_imbalance_detected": false,
+      "imbalance_warning": null
+    },
+    "30s": {
+      "horizon_sec": 30,
+      "threshold_theta": 0.0002,
+      "total_valid_samples": 472,
+      "up_count": 208,
+      "flat_count": 22,
+      "down_count": 242,
+      "up_pct": 44.07,
+      "flat_pct": 4.66,
+      "down_pct": 51.27,
+      "severe_imbalance_detected": true,
+      "imbalance_warning": "FLAT representation is critically low (4.66% < 5.0%)"
+    }
+  },
+  "summary_notes": []
+}
